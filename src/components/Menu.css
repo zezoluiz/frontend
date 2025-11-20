@@ -1,0 +1,24 @@
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  margin: 2rem 0 2.5rem 0;
+}
+.menu button {
+  background: #fff0f6;
+  color: #e91e63;
+  border: none;
+  border-radius: 20px;
+  padding: 0.7rem 1.6rem;
+  font-size: 1.1rem;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 2px 8px #e91e6322;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+.menu button:hover, .menu button.active {
+  background: #e91e63;
+  color: #fff;
+  box-shadow: 0 4px 16px #e91e6344;
+}

@@ -1,0 +1,69 @@
+
+
+.App {
+  text-align: center;
+  min-height: 100vh;
+  font-family: 'Inter', 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+  background: linear-gradient(120deg, #fff0f6 0%, #ffe0f0 40%, #ffb6d5 100%);
+  background-attachment: fixed;
+  transition: background 0.5s;
+}
+
+.App-header {
+  background: transparent;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: #c2185b;
+}
+
+.doceria-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.doceria-logo-placeholder {
+  width: 70px;
+  height: 70px;
+  background: #fff0f6;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #e91e63;
+  font-size: 1.1rem;
+  font-weight: 600;
+  box-shadow: 0 2px 8px #e91e6322;
+  border: 2px dashed #e91e63;
+}
+
+.doceria-title {
+  font-family: 'Inter', 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+  color: #e91e63;
+  font-size: 2.7rem;
+  margin-bottom: 0;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.doceria-slogan {
+  color: #ad1457;
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+}
+
+.doceria-welcome {
+  background: #fff0f6;
+  color: #c2185b;
+  padding: 1.5rem 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 2px 12px #e91e6322;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+}
